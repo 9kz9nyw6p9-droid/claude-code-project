@@ -1,0 +1,12 @@
+# raw footage stays in Google Drive (private, large)
+raw/
+# generated / downloaded
+seg/
+cap/
+fonts/
+au/
+*.wav
+node_modules/
+v/
+__pycache__/
+.env*
