@@ -1,9 +1,12 @@
 # raw footage stays in Google Drive (private, large)
-raw/
+**/raw/*
+!**/raw/.gitkeep
 # generated / downloaded
 seg/
 cap/
-fonts/
+wamd-alarabiyya/fonts/
+work/
+output/
 au/
 *.wav
 node_modules/
