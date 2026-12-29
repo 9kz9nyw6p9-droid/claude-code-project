@@ -195,13 +195,14 @@ def pauses(p, c):
 def main():
     a = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     a.add_argument("project", type=Path)
+    a.add_argument("--config", default="report.json", help="settings file inside PROJECT")
     for o in ("draft", "check", "sheets", "pauses"):
         a.add_argument("--" + o, action="store_true")
     o = a.parse_args()
     p = o.project.resolve()
     if o.sheets:
         return sheets(p)
-    c = json.loads((p / "report.json").read_text("utf8"))
+    c = json.loads((p / o.config).read_text("utf8"))
     if o.pauses:
         return pauses(p, c)
     err, warn = check(p, c)
@@ -214,7 +215,7 @@ def main():
         return
     work = p / "work"
     work.mkdir(exist_ok=True)
-    subprocess.run(["node", str(HERE / "titles.js"), str(p / "report.json"), str(work)], check=True)
+    subprocess.run(["node", str(HERE / "titles.js"), str(p / o.config), str(work)], check=True)
     with ThreadPoolExecutor(4) as ex:
         shots = list(ex.map(lambda s: shot(p, work, s, o.draft), c["shots"]))
     print("→", assemble(p, work, c, shots, audio(p, work, c), o.draft))

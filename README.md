@@ -12,6 +12,7 @@
 | الملف | الوصف |
 |---|---|
 | **`videos/wamd_final.mp4`** | **النسخة المعتمدة**، راوي سعودي بالفصحى |
+| `videos/wamd_gemini.mp4` | نسخة بتعليق Gemini، للمراجعة. إعداداتها في `report_gemini.json` وصوتها `v3/voice.mp3` |
 | `report.json` | إعدادات النسخة المعتمدة بصيغة القالب |
 | `videos/wamd_v2_A_fusha.mp4` | النسخة الثانية، راوي فصحى وثائقي |
 | `videos/wamd_alarabiyya_v1.mp4` | النسخة الأولى، بنص كامل على الشاشة |

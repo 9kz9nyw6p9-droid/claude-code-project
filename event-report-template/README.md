@@ -20,6 +20,8 @@ python3 $B my-event --draft                         # 8. معاينة سريعة
 python3 $B my-event                                 # 9. النسخة النهائية في my-event/output
 ```
 
+لتجربة نسخة أخرى من نفس المشروع: `--config report_other.json` (غيّر `name` داخلها).
+
 اللقطات تُحفظ في `work/`، فتعديل العناوين أو الصوت لا يعيد معالجتها.
 
 ## report.json

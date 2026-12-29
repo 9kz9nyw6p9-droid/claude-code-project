@@ -1,0 +1,45 @@
+{
+  "name": "wamd_gemini",
+  "duration": 47,
+  "theme": {"accent": "#f0cf86", "bg1": "#6d1730", "bg2": "#2c0813"},
+  "shots": [
+    {"file": "raw/IMG_5470.MOV", "start": 21.0, "dur": 3.9},
+    {"file": "raw/IMG_5461.MOV", "start": 0.5, "dur": 2.4},
+    {"file": "raw/IMG_5472.MOV", "start": 1, "dur": 1.9},
+    {"file": "raw/IMG_5453.MOV", "start": 0.5, "dur": 2.1},
+    {"file": "raw/IMG_5471.MOV", "start": 13.5, "dur": 3.3},
+    {"file": "raw/IMG_5484.MOV", "start": 0.5, "dur": 3.4},
+    {"file": "raw/IMG_5451.MOV", "start": 5.5, "dur": 1.6},
+    {"file": "raw/IMG_5470.MOV", "start": 9.3, "dur": 1.7},
+    {"file": "raw/IMG_5482.MOV", "start": 6, "dur": 2.8},
+    {"file": "raw/IMG_5469.MOV", "start": 2.6, "dur": 1.9},
+    {"file": "raw/IMG_5469.MOV", "start": 8.2, "dur": 1.9},
+    {"file": "raw/IMG_5469.MOV", "start": 43.9, "dur": 2.0},
+    {"file": "raw/IMG_5469.MOV", "start": 46.3, "dur": 2.5},
+    {"file": "raw/IMG_5473.MOV", "start": 4.9, "dur": 2.2},
+    {"file": "raw/IMG_5471.MOV", "start": 7.0, "dur": 5.0},
+    {"file": "raw/IMG_5464.MOV", "start": 14, "dur": 2.1},
+    {"file": "raw/IMG_5454.MOV", "start": 3, "dur": 3.4}
+  ],
+  "voice": {
+    "file": "v3/voice.mp3",
+    "parts": [
+      {"from": 0, "to": 3.2, "at": 0.5},
+      {"from": 3.8, "to": 12.6, "at": 4.2},
+      {"from": 13.0, "to": 18.9, "at": 13.9},
+      {"from": 19.27, "to": 31.95, "at": 20.5},
+      {"from": 32.25, "to": 37.05, "at": 38.9}
+    ]
+  },
+  "music": {"file": "mus.mp3", "start": 3, "volume": 0.36},
+  "natural": [
+    {"file": "raw/IMG_5461.MOV", "start": 0.4, "dur": 2.6, "at": 3.8, "volume": 1.6},
+    {"file": "raw/IMG_5471.MOV", "start": 6.9, "dur": 5.3, "at": 33.5, "speech": true}
+  ],
+  "titles": [
+    {"at": 4.2, "until": 8.1, "style": "title", "small": "إطلاق ديوان", "big": "ومض العربية"},
+    {"at": 10.4, "until": 13.4, "style": "name", "small": "الأمير الشاعر الراحل", "big": "بدر بن عبدالمحسن"},
+    {"at": 33.9, "until": 36.9, "style": "label", "small": "من الفيلم المعروض في الحفل"}
+  ],
+  "end": {"at": 43.4, "title": "ومض العربية", "line1": "ديوان الأمير الشاعر الراحل", "line2": "بدر بن عبدالمحسن", "line3": "شعره الفصيح ولوحاته"}
+}
